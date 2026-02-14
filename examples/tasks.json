@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Review Agent Changes",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/review-agent-changes.sh"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  },
+  {
+    "label": "Review Codex Changes",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/review-agent-changes.sh"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  },
+  {
+    "label": "Review Claude Changes",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/review-agent-changes.sh"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  },
+  {
+    "label": "Clear Agent Change Manifest",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/clear-change-manifests.sh agent"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  },
+  {
+    "label": "Clear Codex Change Manifest",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/clear-change-manifests.sh codex"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  },
+  {
+    "label": "Clear Claude Change Manifest",
+    "command": "bash",
+    "args": [
+      "-lc",
+      "~/.codex/skills/zed-workflow/scripts/clear-change-manifests.sh claude"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "no_focus",
+    "hide": "on_success"
+  }
+]

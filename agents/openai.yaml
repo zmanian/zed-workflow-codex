@@ -1,0 +1,7 @@
+version: 1
+skill:
+  name: zed-workflow
+  display_name: Zed Workflow
+  description: Configure Zed and run a unified change review flow for both Codex and Claude sessions.
+  short_description: Zed config + review workflow
+  default_prompt: Set up or run the Zed review workflow and safely merge keymap/settings/tasks changes.

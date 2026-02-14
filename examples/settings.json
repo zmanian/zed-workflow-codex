@@ -1,0 +1,19 @@
+{
+  "git_panel": {
+    "button": true,
+    "dock": "right",
+    "default_width": 360,
+    "status_style": "icon",
+    "sort_by_path": false,
+    "tree_view": false
+  },
+  "git": {
+    "git_gutter": "tracked_files",
+    "inline_blame": {
+      "enabled": true,
+      "delay_ms": 600,
+      "show_commit_summary": true
+    },
+    "hunk_style": "staged_hollow"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "context": "Editor && !menu",
+    "bindings": {
+      "alt-]": "editor::GoToHunk",
+      "alt-[": "editor::GoToPreviousHunk",
+      "alt-\\": "editor::ExpandAllDiffHunks"
+    }
+  }
+]
